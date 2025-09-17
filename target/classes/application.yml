@@ -1,0 +1,35 @@
+# 应用配置
+spring:
+  application:
+    name: xg-sjtb
+    
+  # 数据库配置
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    url: jdbc:mysql://172.17.15.104:3306/icqust?useUnicode=true&characterEncoding=utf-8&useSSL=false&serverTimezone=GMT%2B8
+    username: yx_view
+    password: mBhG72ZtJl
+
+# 服务器配置
+server:
+  port: 8088
+
+# MyBatis-Plus配置
+mybatis-plus:
+  mapper-locations: classpath:mapper/**/*.xml
+  type-aliases-package: com.xg.sjtb.entity
+  configuration:
+    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl # 打印SQL日志
+    map-underscore-to-camel-case: true # 下划线转驼峰
+
+# 定时任务配置
+scheduled:
+  enabled: true # 是否启用定时任务
+  cron: 0 * * * * ?  # 定时任务执行频率，每分钟执行一次
+
+# 第三方接口配置
+third-party:
+  api:
+    url: http://xg.show.wisedu.com/xsfw/sys/yxapp/YxDataPushController/pushData.do # 第三方接口地址
+    connect-timeout: 600000 # 连接超时时间(毫秒)
+    read-timeout: 600000 # 读取超时时间(毫秒)

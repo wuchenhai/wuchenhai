@@ -1,0 +1,16 @@
+com\xg\sjtb\config\ScheduledConfig.class
+com\xg\sjtb\entity\SydTable.class
+com\xg\sjtb\entity\RListTable.class
+com\xg\sjtb\entity\XyTable.class
+com\xg\sjtb\mapper\ZyMapper.class
+com\xg\sjtb\mapper\SydMapper.class
+com\xg\sjtb\entity\ZyTable.class
+com\xg\sjtb\mapper\XyMapper.class
+com\xg\sjtb\service\ThirdPartyService.class
+com\xg\sjtb\config\RestTemplateConfig.class
+com\xg\sjtb\dto\PushDataDTO.class
+com\xg\sjtb\mapper\RListMapper.class
+com\xg\sjtb\config\ThirdPartyConfig.class
+com\xg\sjtb\service\TableDataService.class
+com\xg\sjtb\schedule\DataPushSchedule.class
+com\xg\sjtb\XgSjtbApplication.class
